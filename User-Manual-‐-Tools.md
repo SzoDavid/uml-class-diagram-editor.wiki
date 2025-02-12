@@ -1,35 +1,36 @@
 # Tools
 
-The tools can be selected on the left edge of the canvas on the toolbar.
+The toolbar on the left edge of the canvas provides various tools for editing, moving, adding, and removing elements in the UML class diagram editor.
 
-## Edit
+## Edit Mode
 
-In this mode, you can select tools and edit them in the side panel. 
+In this mode, you can select elements and modify their properties in the side panel.
 
-### Editing connections
+### Editing Connections
 
-When selecting connections like generalization, at first only a part of it is selected, for example an end- or a break point or one of its sections. Clicking on it again, selects the whole connection.
+When selecting a connection (e.g., a generalization), initially, only a part of it is selected—such as an endpoint, a breakpoint, or a section. Clicking on it again selects the entire connection.
 
-If a section is selected, in the side panel a break point can be added to it, which breaks the selected section in two separate sections. 
+If a section is selected, a breakpoint can be added via the side panel, splitting the section into two separate segments.
 
-## Move
+## Move Mode
 
-In this mode, you can move nodes, or the entire canvas. 
+In this mode, you can move nodes or reposition the entire canvas.
 
-### Moving connections
+### Moving Connections
 
-When moving connections like generalization, if an endpoint is selected, if its moved above a classifier node, it gets loosely connected to it, meaning the connection will always point towards the center point of the node, and the endpoint will appear on the edge of the node. This connection can be unlocked, if the endpoint is moved away from the node.
+- If an **endpoint** of a connection is selected and moved over a classifier node, it becomes loosely connected to it. This means the connection will always point toward the node's center, and the endpoint will appear on its edge. The connection can be detached by moving the endpoint away from the node.
+- If a **section** of a connection is selected, moving it will shift its two neighboring points. If either of these points is loosely connected to a node, they will remain fixed.
 
-If a section of the connection is selected, moving it will move its two neighboring points. If one, or both of these points are loosely connected to a node, they wont move.
+## Add Mode
 
-## Add 
+After selecting the `Add` tool, you can choose a node type in the side panel. Once placed on the canvas, the `Edit` tool will automatically be selected unless the '*keep adding*' checkbox is enabled.
 
-After selecting the `Add` tool, on the side panel a type of node can be selected. After placing it on the canvas, the `Edit` tool will be selected, unless the '*keep adding*' checkbox is selected.
+### Adding Connections
 
-### Adding connections
+Connections (e.g., generalizations) can be created by clicking and dragging on the canvas. The connection will be drawn between the starting point (mouse press) and the endpoint (mouse release).
 
-Placing connections like generalization, can be achieved by dragging on the canvas. The connection will appear between the point where the mouse button was pressed down, and where it's been released. If one (or both) of these points were above a classifier node, it gets loosely connected to it, meaning the connection will always point towards the center point of the node, and the endpoint will appear on the edge of the node.
+- If one or both endpoints are placed over a classifier node, they will become loosely connected, ensuring the connection always points to the node's center while appearing on its edge.
 
-## Remove 
+## Remove Mode
 
-When clicking on a node, it will be removed from the canvas.
+Clicking on a node will remove it from the canvas.
