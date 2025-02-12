@@ -25,43 +25,43 @@ When moving nodes, they snap to a grid. You can adjust the grid size here if nec
 
 ## Renderer
 
-### Text size
+### Text Size
 
-The font size used, when rendering text.
+The font size used for rendering text.
 
-### Default width 
+### Default Width
 
-The width of the nodes are relative to the width of the text in them. This is the minimum width of nodes.
+The minimum width of nodes, which is otherwise relative to the text inside them.
 
-### Line height
+### Line Height
 
-Text is rendered in rows. This is the height of these rows.
+The height of each row of text inside nodes.
 
-### Line margin
+### Line Margin
 
-Margin between the border of nodes and the text.
+The spacing between the node’s border and the text inside it.
 
-### Tab size
+### Tab Size
 
-If a classifier's operation's parameter list is too long, they will appear in new lines. These lines will start with a tab, which size is determined by this value.
+If an operation's parameter list is too long, it will wrap onto new lines. These lines will start with an indentation (tab), whose size is determined by this setting.
 
-### Border thickness
+### Border Thickness
 
-How many pixels wide should the node's borders be.
+The thickness of the node's borders, in pixels.
 
-### Underline delta
+### Underline Delta
 
-Some text is underline. This value specifies the position of this underlining relative to the bottom of the text.
+Some text is underlined. This setting determines the position of the underline relative to the bottom of the text.
 
-### Underline thickness
+### Underline Thickness
 
-The thickness of the underlining in pixels.
+The thickness of underlined text, in pixels.
 
-### Width limit to separate parameters
+### Width Limit to Separate Parameters
 
-If text of classifier's operation's parameters is longer than this value, they will be rendered in different rows.
+If an operation’s parameter list exceeds this width, it will be split into multiple lines.
 
-### Dot size
+### Dot Size
 
 The size of the points in a connection line, if they are rendered.
 
