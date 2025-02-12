@@ -1,27 +1,27 @@
 # Settings
 
-Settings can be viewed and edited after clicking on the gear icon on the right end of the navigation bar. To go back to the editor, click on the filename, on the middle.
+Settings can be viewed and modified by clicking the gear icon at the right end of the navigation bar. To return to the editor, click on the filename in the middle of the navigation bar.
 
-Make sure to apply the settings via the '*save*' button. This way it will be included in the saved file.
+Make sure to apply the settings using the '*save*' button. This ensures they are included in the saved file.
 
 ## Options
 
-### Class abstraction display mode
+### Class Abstraction Display Mode
 
-The UML specification allows to way of displaying if a class is abstract. Here its possible to choose between these two:
+The UML specification allows two ways to indicate that a class is abstract. You can choose between:
 
-- `Italic`: Rendering the class' name in italic
-- `Keyword`: Rendering '*{abstract}*' under the class' name
+- `Italic` – The class name is rendered in italic.
+- `Keyword` – The notation '*{abstract}*' is displayed below the class name.
 
-### Show invalidity
+### Show Invalidity
 
-If its checked, invalid nodes will be rendered in red.
+If enabled, invalid nodes will be rendered in red.
 
-### Grid size
+### Grid Size
 
-When moving nodes, they align to a grid. This grid's size can be changed here, if necessary. 
+When moving nodes, they snap to a grid. You can adjust the grid size here if necessary.
 
-> NOTE: Changing the grid size can result in difficulties when aligning nodes relative to each other. It's recommended to set the line height to the double of grid size, and to adjust the text size accordingly.
+> Note: Changing the grid size may make it harder to align nodes. It is recommended to set the line height to twice the grid size and adjust the text size accordingly.
 
 ## Renderer
 
