@@ -107,7 +107,7 @@ An interface is a classifier that declares of a set of coherent public features 
     - The default is *Unspecified*.
 - **Name** - Name of the property. It cannot be empty and must be alphanumeric.
 - **Type** - Type of the property. If it's set, it must be alphanumeric with brackets.
-- **Default value** - Default value of the property. If it's set, it must be alphanumeric.
+- **Default value** - Default value of the property. If it's set, it must be alphanumeric with brackets.
 - **Static** - The name of the property will be underlined.
 - **Derived** - The name of the property will start will `/` to indicate that its value is calculated.
 - **Redefines** - Which inherited property is redefined.
@@ -143,22 +143,41 @@ An interface is a classifier that declares of a set of coherent public features 
 
 ### Parameter
 
-TODO
+- **Name** - Name of the parameter. It cannot be empty and must be alphanumeric.
+- **Type** - Type of the parameter. If it's set, it must be alphanumeric with brackets.
+- **Default value** - Default value of the property. If it's set, it must be alphanumeric with brackets.
+- **Direction** - Can be either: 
+    - *In*,
+    - *Out*,
+    - *In-out*,
+    - The default is *Unspecified*.
+- **Properties** - Multiple can be selected, but the opposite pairs cannot be both active:
+    - *Ordered*,
+    - *Unordered*,
+    - *Unique*,
+    - *Nonunique*,
+    - *Sequence*.
+- **Multiplicity** - See [here](#multiplicity).
 
 ### Multiplicity
 
-TODO
+- **Lower** - Can be either a number, which is at least zero, or empty.
+- **Upper** - Can be either a number, which is at least zero, a `*` or empty. It must be larger than the `Lower` value. 
+
+If the upper value is not set, multiplicity will be ignored.
 
 ## Other Nodes
 
 ### Comment
 
-TODO
+- **Width** - Numeric value which describes how wide will the comment appear.
+- **Comment** - The content of the comment box. Must not be empty.
 
 ### Enumeration
 
-TODO
+- **Name** - The name of the enumeration. It cannot be empty and must be alphanumeric.
+- **Values** - None of the values can be empty and they all have to be alphanumeric.
 
 ### Primitive Type
 
-TODO
+- **Name** - The name of the type. It cannot be empty and must be alphanumeric.

@@ -2,6 +2,19 @@
 
 Here are the possible validation errors and how are they tested:
 
+- **Comment cannot be empty**
+- **Default value must be alphanumeric** - Value must be accepted by the `/^[a-zA-Z0-9_<>[\]|,.]+$/` regex: 
+    - Lowercase letters,
+    - Uppercase letters,
+    - Digits,
+    - Underscore,
+    - Less-than and greater-than symbols (angle brackets),
+    - Square brackets,
+    - Pipe (`|`),
+    - Comma,
+    - Period.
+- **Lower limit must be at least 0** - At multiplicities if lower value is less than 0.
+- **Lower limit must be less than upper** - At multiplicities if upper value is not `*` and is not larger than lower value.
 - **Name is required** - If name field is empty.
 - **Name must be alphanumeric** - Name must be accepted by the `/^[a-zA-Z0-9_<>]+$/` regex:
     - Lowercase letters,
@@ -11,8 +24,11 @@ Here are the possible validation errors and how are they tested:
     - Less-than and greater-than symbols (angle brackets).
 - **Offset must be numeric** - The value must be a number.
 - **Operation cannot be both static and abstract**
+- **Parameter cannot be ordered and unordered in the same time**
+- **Parameter cannot be unique and nonunique in the same time**
 - **Properties "unique" and "ordered" requires multiplicity to be set**
 - **Relationship endpoint is unconnected** - If the endpoint is not connected to a node.
+- **The only acceptable non-numeric value is "*"** - At multiplicities the upper value can either be numeric or `*`.
 - **The two endpoints are connected to the same node** 
 - **Type must be alphanumeric** - Type must be accepted by the `/^[a-zA-Z0-9_<>[\]|,.]+$/` regex: 
     - Lowercase letters,
@@ -24,4 +40,5 @@ Here are the possible validation errors and how are they tested:
     - Pipe (`|`),
     - Comma,
     - Period.
+- **Upper limit must be larger than 0** - At multiplicities if upper value is not `*` and is less than 0.
 - **Value cannot contain only whitespace characters** - If the value only contains a space for example.
