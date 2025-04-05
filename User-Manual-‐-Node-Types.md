@@ -9,6 +9,7 @@
     - [Aggregation](#aggregation)
     - [Composition](#composition)
     - [Generalization](#genrealization)
+    - [Realization](#realization)
 - [Features](#features)
     - [Property](#property)
     - [Operation](#operation)
@@ -92,6 +93,10 @@ An interface is a classifier that declares of a set of coherent public features 
     - **Multiplicity** - See [here](#multiplicity).
 
 ### Genrealization 
+
+- **Reversed** - Changes the direction of the generalization.
+
+### Realization
 
 - **Reversed** - Changes the direction of the generalization.
 
