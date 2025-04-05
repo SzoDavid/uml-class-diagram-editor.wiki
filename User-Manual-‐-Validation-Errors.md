@@ -24,8 +24,12 @@ Here are the possible validation errors and how are they tested:
     - Less-than and greater-than symbols (angle brackets).
 - **Offset must be numeric** - The value must be a number.
 - **Operation cannot be both static and abstract**
+- **Operation cannot be ordered and unordered in the same time**
+- **Operation cannot be unique and nonunique in the same time**
 - **Parameter cannot be ordered and unordered in the same time**
 - **Parameter cannot be unique and nonunique in the same time**
+- **Property cannot be ordered and unordered in the same time**
+- **Property cannot be unique and nonunique in the same time**
 - **Properties "unique" and "ordered" requires multiplicity to be set**
 - **Relationship endpoint is unconnected** - If the endpoint is not connected to a node.
 - **The only acceptable non-numeric value is "*"** - At multiplicities the upper value can either be numeric or `*`.
